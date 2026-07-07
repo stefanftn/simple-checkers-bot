@@ -36,7 +36,7 @@ The board is internally represented as a list of 32 squares (only the dark, play
 ## Project structure
 
 ```
-.
+src/
 ├── main.py           # Main game loop, loading/saving the move cache, calling the bot
 ├── game.py           # Game class - game state, selection, moves, undo
 ├── board.py          # Board class - game rules, move/jump generation, position evaluation
@@ -45,11 +45,8 @@ The board is internally represented as a list of 32 squares (only the dark, play
 ├── move_stack.py     # Move stack used for the undo functionality
 ├── draw.py           # Drawing the board, pieces, and available moves
 ├── constants.py      # Colors, dimensions, image paths
-├── images/           # King (crown) icons
-├── screenshots/       # Images for the README
 ├── moves.txt         # Cache of already-evaluated positions (generated/updated automatically)
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ## How the bot works
