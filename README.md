@@ -113,4 +113,4 @@ The player always plays the white pieces and moves first; after every white move
 
 ## Author
 Stefan Ilić
-- Project made as part of the *Algorithms and Data Structures* course.
+- Project made as part of the *Algorithms and Data Structures* course (2nd semester, 2024).
